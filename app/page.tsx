@@ -2,6 +2,7 @@ import { Header } from '@/components/header'
 import { FilterBar } from '@/components/filter-bar'
 import { FAQ } from '@/components/faq'
 import { ContactForm } from '@/components/contact-form'
+import { Pricing } from '@/components/pricing'
 import { Footer } from '@/components/footer'
 import { hooks } from '@/lib/hooks-data'
 
@@ -23,6 +24,7 @@ export default function Home() {
         </div>
         <FAQ />
         <ContactForm />
+        <Pricing />
       </main>
       <Footer />
     </div>
