@@ -30,7 +30,7 @@ export function ContactForm() {
 
       {status === 'success' ? (
         <div className="rounded-lg border border-green-200 dark:border-green-800 bg-green-50 dark:bg-green-950 px-6 py-5 text-sm text-green-700 dark:text-green-300">
-          Thanks for reaching out — we&apos;ll get back to you soon.
+          Thanks for reaching out - Our team will get back to you soon.
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-5 max-w-xl">
