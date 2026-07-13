@@ -22,9 +22,9 @@ export function ContactForm() {
   }
 
   return (
-    <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-16 border-t border-gray-200 dark:border-gray-800">
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Contact us</h2>
-      <p className="text-gray-500 dark:text-gray-400 mb-8">
+    <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-16 border-t border-stone-200 dark:border-stone-800">
+      <h2 className="font-serif text-2xl sm:text-3xl font-medium text-stone-900 dark:text-stone-50 mb-2">Contact us</h2>
+      <p className="text-stone-500 dark:text-stone-400 mb-8">
         Have a question or suggestion? We&apos;d love to hear from you.
       </p>
 
@@ -36,7 +36,7 @@ export function ContactForm() {
         <form onSubmit={handleSubmit} className="space-y-5 max-w-xl">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div>
-              <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+              <label htmlFor="name" className="block text-sm font-medium text-stone-700 dark:text-stone-300 mb-1.5">
                 Name
               </label>
               <input
@@ -47,11 +47,11 @@ export function ContactForm() {
                 value={form.name}
                 onChange={handleChange}
                 placeholder="Your name"
-                className="w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 px-3.5 py-2.5 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition"
+                className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 px-3.5 py-2.5 text-sm text-stone-900 dark:text-stone-50 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-clay-500 transition"
               />
             </div>
             <div>
-              <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+              <label htmlFor="email" className="block text-sm font-medium text-stone-700 dark:text-stone-300 mb-1.5">
                 Email
               </label>
               <input
@@ -62,12 +62,12 @@ export function ContactForm() {
                 value={form.email}
                 onChange={handleChange}
                 placeholder="you@example.com"
-                className="w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 px-3.5 py-2.5 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition"
+                className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 px-3.5 py-2.5 text-sm text-stone-900 dark:text-stone-50 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-clay-500 transition"
               />
             </div>
           </div>
           <div>
-            <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+            <label htmlFor="message" className="block text-sm font-medium text-stone-700 dark:text-stone-300 mb-1.5">
               Message
             </label>
             <textarea
@@ -78,7 +78,7 @@ export function ContactForm() {
               value={form.message}
               onChange={handleChange}
               placeholder="Tell us what's on your mind…"
-              className="w-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 px-3.5 py-2.5 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition resize-none"
+              className="w-full rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 px-3.5 py-2.5 text-sm text-stone-900 dark:text-stone-50 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-clay-500 transition resize-none"
             />
           </div>
           {status === 'error' && (
@@ -89,7 +89,7 @@ export function ContactForm() {
           <button
             type="submit"
             disabled={status === 'submitting'}
-            className="inline-flex items-center gap-2 rounded-lg bg-blue-600 hover:bg-blue-700 disabled:opacity-60 disabled:cursor-not-allowed px-5 py-2.5 text-sm font-medium text-white transition-colors"
+            className="inline-flex items-center gap-2 rounded-lg bg-clay-600 hover:bg-clay-700 disabled:opacity-60 disabled:cursor-not-allowed px-5 py-2.5 text-sm font-medium text-white transition-colors"
           >
             {status === 'submitting' ? 'Sending…' : 'Send message'}
           </button>

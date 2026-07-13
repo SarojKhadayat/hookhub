@@ -38,22 +38,22 @@ export function Pricing() {
   const [annual, setAnnual] = useState(false)
 
   return (
-    <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-16 border-t border-gray-200 dark:border-gray-800">
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+    <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-16 border-t border-stone-200 dark:border-stone-800">
+      <h2 className="font-serif text-2xl sm:text-3xl font-medium text-stone-900 dark:text-stone-50 mb-2">
         Simple, transparent pricing
       </h2>
-      <p className="text-gray-500 dark:text-gray-400 mb-8">
+      <p className="text-stone-500 dark:text-stone-400 mb-8">
         Start for free. Upgrade when you need more reach.
       </p>
 
       <div className="flex items-center gap-3 mb-10">
-        <span className={`text-sm font-medium ${!annual ? 'text-gray-900 dark:text-white' : 'text-gray-500 dark:text-gray-400'}`}>
+        <span className={`text-sm font-medium ${!annual ? 'text-stone-900 dark:text-stone-50' : 'text-stone-500 dark:text-stone-400'}`}>
           Monthly
         </span>
         <button
           onClick={() => setAnnual(!annual)}
-          className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 ${
-            annual ? 'bg-indigo-600' : 'bg-gray-200 dark:bg-gray-700'
+          className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors focus:outline-none focus:ring-2 focus:ring-clay-500 focus:ring-offset-2 ${
+            annual ? 'bg-clay-600' : 'bg-stone-200 dark:bg-stone-700'
           }`}
           role="switch"
           aria-checked={annual}
@@ -65,7 +65,7 @@ export function Pricing() {
             }`}
           />
         </button>
-        <span className={`text-sm font-medium ${annual ? 'text-gray-900 dark:text-white' : 'text-gray-500 dark:text-gray-400'}`}>
+        <span className={`text-sm font-medium ${annual ? 'text-stone-900 dark:text-stone-50' : 'text-stone-500 dark:text-stone-400'}`}>
           Annual
         </span>
         {annual && (
@@ -84,32 +84,32 @@ export function Pricing() {
               key={tier.name}
               className={`flex flex-col rounded-xl border p-6 shadow-sm ${
                 tier.highlighted
-                  ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-50 dark:bg-indigo-950'
-                  : 'border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900'
+                  ? 'border-clay-600 dark:border-clay-500 bg-clay-50 dark:bg-clay-900/30'
+                  : 'border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900'
               }`}
             >
               <div className="mb-4">
-                <h3 className="text-base font-semibold text-gray-900 dark:text-white mb-1">
+                <h3 className="text-base font-semibold text-stone-900 dark:text-stone-50 mb-1">
                   {tier.name}
                 </h3>
-                <p className="text-sm text-gray-500 dark:text-gray-400">
+                <p className="text-sm text-stone-500 dark:text-stone-400">
                   {tier.description}
                 </p>
               </div>
 
               <div className="mb-6">
-                <span className="text-3xl font-bold text-gray-900 dark:text-white">
+                <span className="text-3xl font-bold text-stone-900 dark:text-stone-50">
                   ${price}
                 </span>
-                <span className="text-sm text-gray-500 dark:text-gray-400 ml-1">
+                <span className="text-sm text-stone-500 dark:text-stone-400 ml-1">
                   {price === 0 ? 'forever' : annual ? '/mo, billed annually' : '/mo'}
                 </span>
               </div>
 
               <ul className="flex flex-col gap-2.5 mb-8 flex-1">
                 {tier.features.map((feature) => (
-                  <li key={feature} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
-                    <svg className="mt-0.5 shrink-0 text-indigo-600 dark:text-indigo-400" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <li key={feature} className="flex items-start gap-2 text-sm text-stone-700 dark:text-stone-300">
+                    <svg className="mt-0.5 shrink-0 text-clay-600 dark:text-clay-400" width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M2.5 7L5.5 10L11.5 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                     {feature}
@@ -120,8 +120,8 @@ export function Pricing() {
               <button
                 className={`w-full rounded-lg px-4 py-2.5 text-sm font-medium transition-colors ${
                   tier.highlighted
-                    ? 'bg-indigo-600 hover:bg-indigo-700 text-white'
-                    : 'bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-900 dark:text-white'
+                    ? 'bg-clay-600 hover:bg-clay-700 text-white'
+                    : 'bg-stone-100 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-900 dark:text-stone-50'
                 }`}
               >
                 {tier.cta}

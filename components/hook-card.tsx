@@ -6,23 +6,23 @@ interface HookCardProps {
 
 export function HookCard({ hook }: HookCardProps) {
   return (
-    <div className="flex flex-col gap-3 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 shadow-sm hover:shadow-md transition-shadow">
+    <div className="flex flex-col gap-3 rounded-xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 shadow-sm hover:shadow-md hover:border-clay-300 dark:hover:border-clay-800 transition-all">
       <span
         className={`self-start rounded-full px-2.5 py-0.5 text-xs font-medium ${CATEGORY_COLORS[hook.category]}`}
       >
         {hook.category}
       </span>
       <div className="flex flex-col gap-1.5 flex-1">
-        <h2 className="text-base font-semibold text-gray-900 dark:text-white leading-snug">
+        <h2 className="text-base font-semibold text-stone-900 dark:text-stone-50 leading-snug">
           {hook.name}
         </h2>
-        <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed line-clamp-3">
+        <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed line-clamp-3">
           {hook.description}
         </p>
       </div>
       <div className="flex items-center justify-between pt-1">
         {hook.author && (
-          <span className="text-xs text-gray-400 dark:text-gray-500">
+          <span className="text-xs text-stone-400 dark:text-stone-500">
             by {hook.author}
           </span>
         )}
@@ -30,7 +30,7 @@ export function HookCard({ hook }: HookCardProps) {
           href={hook.repoUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="ml-auto text-sm font-medium text-indigo-600 dark:text-indigo-400 hover:text-indigo-800 dark:hover:text-indigo-300 flex items-center gap-1 transition-colors"
+          className="ml-auto text-sm font-medium text-clay-600 dark:text-clay-400 hover:text-clay-800 dark:hover:text-clay-300 flex items-center gap-1 transition-colors"
         >
           View on GitHub
           <svg
