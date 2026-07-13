@@ -40,28 +40,28 @@ export function FAQ() {
 
   return (
     <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-16">
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+      <h2 className="font-serif text-2xl sm:text-3xl font-medium text-stone-900 dark:text-stone-50 mb-2">
         Frequently asked questions
       </h2>
-      <p className="text-gray-500 dark:text-gray-400 mb-8">
+      <p className="text-stone-500 dark:text-stone-400 mb-8">
         Everything you need to know about Claude Code hooks.
       </p>
-      <div className="divide-y divide-gray-200 dark:divide-gray-800 border-t border-b border-gray-200 dark:border-gray-800">
+      <div className="divide-y divide-stone-200 dark:divide-stone-800 border-t border-b border-stone-200 dark:border-stone-800">
         {faqs.map((faq, i) => (
           <div key={i}>
             <button
               onClick={() => setOpenIndex(openIndex === i ? null : i)}
               className="w-full flex items-center justify-between py-5 text-left gap-4 group"
             >
-              <span className="text-sm font-medium text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              <span className="text-sm font-medium text-stone-900 dark:text-stone-50 group-hover:text-clay-600 dark:group-hover:text-clay-400 transition-colors">
                 {faq.question}
               </span>
-              <span className="shrink-0 text-gray-400 dark:text-gray-500 text-lg leading-none select-none">
+              <span className="shrink-0 text-stone-400 dark:text-stone-500 text-lg leading-none select-none">
                 {openIndex === i ? '−' : '+'}
               </span>
             </button>
             {openIndex === i && (
-              <p className="pb-5 text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="pb-5 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
                 {faq.answer}
               </p>
             )}

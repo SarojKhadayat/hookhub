@@ -24,8 +24,8 @@ export function FilterBar({ hooks }: FilterBarProps) {
           onClick={() => setActive('All')}
           className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
             active === 'All'
-              ? 'bg-indigo-600 text-white'
-              : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700'
+              ? 'bg-clay-600 text-white'
+              : 'bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-400 dark:hover:bg-stone-700'
           }`}
         >
           All
@@ -39,8 +39,8 @@ export function FilterBar({ hooks }: FilterBarProps) {
               onClick={() => setActive(cat)}
               className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
                 active === cat
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700'
+                  ? 'bg-clay-600 text-white'
+                  : 'bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-400 dark:hover:bg-stone-700'
               }`}
             >
               {cat}
@@ -51,7 +51,7 @@ export function FilterBar({ hooks }: FilterBarProps) {
       </div>
 
       {filtered.length === 0 ? (
-        <p className="text-sm text-gray-500 dark:text-gray-400">No hooks in this category yet.</p>
+        <p className="text-sm text-stone-500 dark:text-stone-400">No hooks in this category yet.</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filtered.map((hook) => (
